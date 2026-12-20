@@ -9,7 +9,7 @@ The main objective is to maintain data integrity through primary keys, foreign k
 ## 🔗 Important Links
 
 - **ERD Diagram:** [View ERD](https://drawsql.app/teams/aritro-mazumdar/diagrams/event-mannagement)
-- **Viva Video:** [Watch Viva Video](YOUR_VIDEO_LINK)
+- **Viva Video:** [Watch Viva Video](https://drive.google.com/drive/folders/1HbLRHb1KX-4MkIWnSwygDoIZrDTWD9pl?usp=sharing)
 
 ---
 
@@ -143,14 +143,14 @@ Uses WHERE, GROUP BY, HAVING, COUNT, and SUM to calculate confirmed bookings, to
 ![Query 4](https://i.ibb.co.com/jP74qyYs/image.png)
 
 
-
+---
 ## Conclusion
 
 Through this project, I gained practical experience in relational database design, PostgreSQL data types, constraints, primary keys, foreign keys, and table relationships.
 
 I also improved my understanding of SQL queries, joins, filtering, grouping, and aggregate functions by implementing different reports for the EventHive system.
 
-
+---
 
 ### 👨‍💻 About Me
 
